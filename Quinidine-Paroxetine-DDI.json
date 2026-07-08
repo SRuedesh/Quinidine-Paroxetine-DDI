@@ -2886,7 +2886,7 @@
       "Name": "Schoedel (2012) - DDI - quinidine-dextromethorphan-paroxetine, 30/30/20 mg, po, n=14 (EM)",
       "Model": "4Comp",
       "ObservedData": [
-        "Schoedel (2012) - DDI- quinidine-dextromethorphan-paroxetine, 30/30/20 mg, po, n=14 (EM), paroxetine (DDIl)",
+        "Schoedel (2012) - DDI - quinidine-dextromethorphan-paroxetine, 30/30/20 mg, po, n=14 (EM), paroxetine (DDI)",
         "Schoedel (2012) - DDI - quinidine-dextromethorphan-paroxetine, 30/30/20 mg, po, n=14 (EM), paroxetine (control)"
       ],
       "Solver": {
@@ -3490,9 +3490,9 @@
               }
             },
             {
-              "Name": "Schoedel (2012) - DDI- quinidine-dextromethorphan-paroxetine, 30/30/20 mg, po, n=14 (EM), paroxetine (DDIl)-Paroxetine-Peripheral Venous Blood-Plasma-Measurement",
-              "X": "Schoedel (2012) - DDI- quinidine-dextromethorphan-paroxetine, 30/30/20 mg, po, n=14 (EM), paroxetine (DDIl)|Time",
-              "Y": "Schoedel (2012) - DDI- quinidine-dextromethorphan-paroxetine, 30/30/20 mg, po, n=14 (EM), paroxetine (DDIl)|ObservedData|Peripheral Venous Blood|Plasma|Paroxetine|Measurement",
+              "Name": "Schoedel (2012) - DDI - quinidine-dextromethorphan-paroxetine, 30/30/20 mg, po, n=14 (EM), paroxetine (DDI)-Paroxetine-Peripheral Venous Blood-Plasma-Measurement",
+              "X": "Schoedel (2012) - DDI - quinidine-dextromethorphan-paroxetine, 30/30/20 mg, po, n=14 (EM), paroxetine (DDI)|Time",
+              "Y": "Schoedel (2012) - DDI - quinidine-dextromethorphan-paroxetine, 30/30/20 mg, po, n=14 (EM), paroxetine (DDI)|ObservedData|Peripheral Venous Blood|Plasma|Paroxetine|Measurement",
               "CurveOptions": {
                 "Color": "#00C0C0",
                 "LegendIndex": 8,
@@ -3632,7 +3632,7 @@
       }
     },
     {
-      "Name": "Schoedel (2012) - DDI- quinidine-dextromethorphan-paroxetine, 30/30/20 mg, po, n=14 (EM), paroxetine (DDIl)",
+      "Name": "Schoedel (2012) - DDI - quinidine-dextromethorphan-paroxetine, 30/30/20 mg, po, n=14 (EM), paroxetine (DDI)",
       "ExtendedProperties": [
         {
           "Name": "Molecule",
@@ -3659,7 +3659,7 @@
         {
           "Name": "Measurement",
           "QuantityInfo": {
-            "Path": "Schoedel (2012) - DDI- quinidine-dextromethorphan-paroxetine, 30/30/20 mg, po, n=14 (EM), paroxetine (DDIl)|ObservedData|Peripheral Venous Blood|Plasma|Paroxetine|Measurement"
+            "Path": "Schoedel (2012) - DDI - quinidine-dextromethorphan-paroxetine, 30/30/20 mg, po, n=14 (EM), paroxetine (DDI)|ObservedData|Peripheral Venous Blood|Plasma|Paroxetine|Measurement"
           },
           "DataInfo": {
             "Origin": "Observation",
@@ -3686,7 +3686,7 @@
       "BaseGrid": {
         "Name": "Time",
         "QuantityInfo": {
-          "Path": "Schoedel (2012) - DDI- quinidine-dextromethorphan-paroxetine, 30/30/20 mg, po, n=14 (EM), paroxetine (DDIl)|Time",
+          "Path": "Schoedel (2012) - DDI - quinidine-dextromethorphan-paroxetine, 30/30/20 mg, po, n=14 (EM), paroxetine (DDI)|Time",
           "Type": "Time"
         },
         "DataInfo": {
@@ -3716,7 +3716,7 @@
       "Name": "Paroxetine",
       "Classifiables": [
         "Schoedel (2012) - DDI - quinidine-dextromethorphan-paroxetine, 30/30/20 mg, po, n=14 (EM), paroxetine (control)",
-        "Schoedel (2012) - DDI- quinidine-dextromethorphan-paroxetine, 30/30/20 mg, po, n=14 (EM), paroxetine (DDIl)"
+        "Schoedel (2012) - DDI - quinidine-dextromethorphan-paroxetine, 30/30/20 mg, po, n=14 (EM), paroxetine (DDI)"
       ]
     }
   ],
