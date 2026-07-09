@@ -542,11 +542,11 @@
       "Parameters": [
         {
           "Path": "Organism|Bone|Intracellular|UGT2B15|Relative expression",
-          "Value": 5.8296E-06
+          "Value": 5.8296e-06
         },
         {
           "Path": "Organism|Brain|Intracellular|UGT2B15|Relative expression",
-          "Value": 3.139E-06
+          "Value": 3.139e-06
         },
         {
           "Path": "Organism|Gonads|Intracellular|UGT2B15|Relative expression",
@@ -761,7 +761,7 @@
           "Parameters": [
             {
               "Name": "Specific intestinal permeability (transcellular)",
-              "Value": 8.5792663387E-06,
+              "Value": 6.472015277e-06,
               "Unit": "cm/min",
               "ValueOrigin": {
                 "Source": "ParameterIdentification",
@@ -911,7 +911,7 @@
             },
             {
               "Name": "kcat",
-              "Value": 0.433377572,
+              "Value": 3.8413006533,
               "Unit": "1/min",
               "ValueOrigin": {
                 "Source": "ParameterIdentification",
@@ -938,7 +938,7 @@
             },
             {
               "Name": "Km",
-              "Value": 1.26,
+              "Value": 0.23,
               "Unit": "µmol/l",
               "ValueOrigin": {
                 "Source": "Publication",
@@ -948,7 +948,7 @@
             },
             {
               "Name": "kcat",
-              "Value": 5.002980437,
+              "Value": 0.7653583636,
               "Unit": "1/min",
               "ValueOrigin": {
                 "Source": "ParameterIdentification",
@@ -1131,7 +1131,7 @@
             },
             {
               "Name": "Specific clearance",
-              "Value": 0.315030465,
+              "Value": 0.4523113726,
               "Unit": "1/min",
               "ValueOrigin": {
                 "Source": "ParameterIdentification",
@@ -1154,7 +1154,7 @@
             },
             {
               "Name": "Specific clearance",
-              "Value": 0.073902982,
+              "Value": 0.0784146784,
               "Unit": "1/min",
               "ValueOrigin": {
                 "Source": "ParameterIdentification",
@@ -1246,7 +1246,7 @@
           "Parameters": [
             {
               "Name": "Specific intestinal permeability (transcellular)",
-              "Value": 2.48E-06,
+              "Value": 2.48e-06,
               "Unit": "cm/min",
               "ValueOrigin": {
                 "Source": "ParameterIdentification",
@@ -2084,7 +2084,7 @@
           "Parameters": [
             {
               "Name": "Specific intestinal permeability (transcellular)",
-              "Value": 3.93E-05,
+              "Value": 3.93e-05,
               "Unit": "cm/min",
               "ValueOrigin": {
                 "Source": "ParameterIdentification",
@@ -2890,9 +2890,9 @@
         "Schoedel (2012) - DDI - quinidine-dextromethorphan-paroxetine, 30/30/20 mg, po, n=14 (EM), paroxetine (control)"
       ],
       "Solver": {
-        "AbsTol": 1E-16,
-        "RelTol": 1E-07,
-        "H0": 1E-12
+        "AbsTol": 1e-16,
+        "RelTol": 1e-07,
+        "H0": 1e-12
       },
       "OutputSchema": [
         {
